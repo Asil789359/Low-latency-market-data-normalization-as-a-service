@@ -1,0 +1,17 @@
+Build (Windows, CMake):
+
+1) Create build dir
+   mkdir build
+
+2) Configure
+   cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+
+3) Build
+   cmake --build build -j
+
+Run demo:
+   build\normalization_service
+
+Run scaffold benchmark:
+   build\normalization_service --bench
+
